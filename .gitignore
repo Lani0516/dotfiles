@@ -1,0 +1,16 @@
+# Not compatible on any machine
+btop/
+configstore/
+github-copilot/
+htop/
+iterm2/
+neofetch/
+simple-update-notifier/
+wireshark/
+yarn/
+
+# Git files
+**/.git/
+
+# Mac shit
+.DS_Store
