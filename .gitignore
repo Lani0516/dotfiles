@@ -9,8 +9,25 @@ simple-update-notifier/
 wireshark/
 yarn/
 
+# Secrets / auth tokens
+gh/
+
+# Agent tooling runtime state
+.omc/
+caveman/
+kilo/
+opencode/
+
+# Node
+**/node_modules/
+**/package-lock.json
+
+# Backup files
+**/*.backup-*
+
 # Git files
 **/.git/
+git/
 
 # Mac shit
 .DS_Store
