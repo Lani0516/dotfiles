@@ -1,1 +1,0 @@
-source "/Users/lani/.deno/env.fish"
